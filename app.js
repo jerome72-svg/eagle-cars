@@ -1,6 +1,5 @@
-
 /* =========================================================
-   FAIRWAYS CARS
+   EAGLE MOTOR CO.
    Showroom Application Logic
    ========================================================= */
 
@@ -241,7 +240,7 @@ function imageFallback() {
                 font-size="27"
                 text-anchor="middle"
             >
-                FAIRWAYS CARS
+                EAGLE MOTOR CO.
             </text>
             <text
                 x="50%"
@@ -343,7 +342,7 @@ function switchHeroImage(imagePath, vehicleName, colorName) {
         imageSwitchTimer = setTimeout(() => {
 
             heroImage.src = imageFallback();
-            heroImage.alt = 'Fairways vehicle image preview';
+            heroImage.alt = 'Eagle Motor Co. vehicle image preview';
 
             heroImage.classList.remove('is-switching');
 
@@ -827,7 +826,7 @@ function initialiseShowroom() {
         firstColor.name.toUpperCase();
 
     console.log(
-        'Fairways Cars showroom successfully initialised.'
+        'Eagle Motor Co. showroom successfully initialised.'
     );
 
 }
